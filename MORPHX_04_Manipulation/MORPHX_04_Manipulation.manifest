@@ -1,0 +1,12 @@
+{
+  "type": "script",
+  "supportedOS": "windows|mac",
+  "author": "MORPH-X concept",
+  "autodeskProduct": "Fusion360",
+  "description": {
+    "": "MORPHX_04_Manipulation"
+  },
+  "editEnabled": true,
+  "version": "1.0.0",
+  "runOnStartup": false
+}
