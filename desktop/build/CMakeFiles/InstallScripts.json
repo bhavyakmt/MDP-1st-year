@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Bhavy/OneDrive/Desktop/MORPHX_Software_Starter/desktop/build/cmake_install.cmake",
+		"C:/Users/Bhavy/OneDrive/Desktop/MORPHX_Software_Starter/desktop/build/raylib-build/cmake_install.cmake",
+		"C:/Users/Bhavy/OneDrive/Desktop/MORPHX_Software_Starter/desktop/build/raylib-build/raylib/cmake_install.cmake",
+		"C:/Users/Bhavy/OneDrive/Desktop/MORPHX_Software_Starter/desktop/build/raylib-build/raylib/external/glfw/cmake_install.cmake",
+		"C:/Users/Bhavy/OneDrive/Desktop/MORPHX_Software_Starter/desktop/build/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

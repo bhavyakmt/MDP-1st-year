@@ -1,0 +1,88 @@
+{
+	"abstract" : true,
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"find_package",
+			"include",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"C:/raylib/w64devkit/share/cmake-4.4/Modules/FindOpenGL.cmake",
+			"C:/raylib/raylib/cmake/LibraryConfigurations.cmake",
+			"C:/raylib/raylib/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 57,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 52,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 869,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 873,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"id" : "OpenGL::GLU::@0c271260c3b05d35c250",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::GL::@0c271260c3b05d35c250"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::GL::@0c271260c3b05d35c250"
+		}
+	],
+	"local" : true,
+	"name" : "OpenGL::GLU",
+	"paths" : 
+	{
+		"build" : "raylib-build/raylib",
+		"source" : "C:/raylib/raylib/src"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
